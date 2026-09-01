@@ -1,4 +1,4 @@
-
+<img width="586" height="522" alt="logo" src="https://github.com/user-attachments/assets/5da2dbce-2841-488a-8ae3-0922e75058d2" />
 Monitoramento inteligente de plantas por área — temperatura, umidade do ar e luminosidade, em qualquer ambiente.
 
 ***
