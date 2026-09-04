@@ -12,4 +12,4 @@ O FitoSfera é uma solução de monitoramento inteligente para jardins e ambient
 * Lucas Vilarinho
 * Matheus Carneiro
 
-[Product Backlog]
+[Product Backlog](https://github.com/orgs/ES2-UFPI/projects/119/views/2)
