@@ -6,6 +6,14 @@ Monitoramento inteligente de plantas por área — temperatura, umidade do ar e 
 ## O Projeto
 O FitoSfera é uma solução de monitoramento inteligente para jardins e ambientes com plantas, sejam eles internos, externos ou mistos. Ao invés de acompanhar planta por planta, o sistema organiza o monitoramento por zonas, permitindo que qualquer quantidade de plantas seja acompanhada de forma flexível. Usando sensores de temperatura, umidade do ar e luminosidade em um dado ambiente, o FitoSfera centraliza as condições ambientais em tempo real, facilitando identificar rapidamente zonas com pouca luz, ar seco demais ou temperaturas fora do ideal, além de outras informações úteis que auxiliam no cuidado geral do jardim.
 
+## Resumo do sistema
+ 
+- **Plataforma:** app Android nativo, distribuído via Expo (sem versão iOS/web).
+- **Sem servidor:** todo o estado fica no próprio aparelho; a única comunicação externa é com o
+  sensor, na rede local.
+- **Arquitetura planejada:** hexagonal (portas e adaptadores), em quatro camadas concêntricas:
+  a dependência deverá sempre apontar para dentro, em direção ao núcleo.
+
 ## Membros da equipe
 * Felipe Gabriel 
 * Gabriel Araújo
