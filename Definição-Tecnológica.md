@@ -1,6 +1,6 @@
 # Definição Tecnológica
 
-Tecnologias já escolhidas antes do início do código, para orientar a primeira sprint:
+Tecnologias escolhidas:
 
 | Camada | Tecnologia escolhida | Motivação |
 |---|---|---|
