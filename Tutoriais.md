@@ -204,10 +204,11 @@ Assim como as notificações, essa tarefa só é agendada de verdade pelo Androi
 ## Vídeos da equipe
 
 | Integrante | Tema do vídeo | Link |
-|---|---|---|
-| | | |
-| | | |
-| | | |
+| --- | --- | --- |
+| Lucas Vilarinho | Básico |  |
+| Felipe Gabriel | Persistência |  |
+| Matheus Carneiro | Comunicação |  |
+| Gabriel Araújo | Notificações e Segundo Plano |  |
 
 ---
 
