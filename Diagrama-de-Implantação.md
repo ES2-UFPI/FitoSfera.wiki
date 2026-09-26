@@ -40,7 +40,7 @@ flowchart TB
 
 - **Nó "Smartphone Android":** único nó de execução do sistema. Nele deve rodar o único artefato
   de software do projeto que é o próprio bundle React Native/Expo, contendo as quatro camadas da
-  arquitetura ([Visão Geral](Visao-Geral)). Não está prevista distribuição em múltiplos
+  arquitetura ([Visão Geral](Visão-Geral)). Não está prevista distribuição em múltiplos
   processos, dado que telas, casos de uso, regras de domínio e adaptadores de infraestrutura vão
   compartilhar o mesmo runtime JavaScript.
 - **Persistência local:** o app deverá gravar e ler o jardim do usuário
