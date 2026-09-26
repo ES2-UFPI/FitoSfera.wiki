@@ -90,7 +90,7 @@ Bibliotecas de terceiros só deverão aparecer nas camadas externas (**infraestr
 ## Comunicação com outros sistemas
 
 O FitoSfera **não terá back-end próprio**. A única comunicação externa prevista é com o
-dispositivo sensor (hardware baseado em ESP32, ver [Diagrama de Implantação](Diagrama-de-Implantacao)),
+dispositivo sensor (hardware baseado em ESP32, ver [Diagrama de Implantação](Diagrama-de-Implantação)),
 via HTTP na rede local ou tecnologias de proximidade como BLE. Não está
 prevista nuvem, API externa nem autenticação.
 
