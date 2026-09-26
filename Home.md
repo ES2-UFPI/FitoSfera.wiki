@@ -16,10 +16,10 @@ O FitoSfera é uma solução de monitoramento inteligente para jardins e ambient
 
 ## Páginas de definição da arquitetura
 
-- [Visão Geral]()
-- [Detalhamento dos Módulos]()
-- [Diagrama de Implantação]()
-- [Definição Tecnológica]()
+- [Visão Geral](Visão-Geral)
+- [Detalhamento dos Módulos](Detalhamento-dos-Módulos)
+- [Diagrama de Implantação](Diagrama-de-Implantação)
+- [Definição Tecnológica](Definição-Tecnológica)
 
 ## Membros da equipe
 * Felipe Gabriel 
