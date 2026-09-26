@@ -14,10 +14,18 @@ O FitoSfera é uma solução de monitoramento inteligente para jardins e ambient
 - **Arquitetura planejada:** hexagonal (portas e adaptadores), em quatro camadas concêntricas:
   a dependência deverá sempre apontar para dentro, em direção ao núcleo.
 
+## Páginas de definição da arquitetura
+
+- [Visão Geral]()
+- [Detalhamento dos Módulos]()
+- [Diagrama de Implantação]()
+- [Definição Tecnológica]()
+
 ## Membros da equipe
 * Felipe Gabriel 
 * Gabriel Araújo
 * Lucas Vilarinho
 * Matheus Carneiro
 
-[Product Backlog](https://github.com/orgs/ES2-UFPI/projects/119/views/2)
+## Aba de projeto
+- [Product Backlog](https://github.com/orgs/ES2-UFPI/projects/119/views/2)
