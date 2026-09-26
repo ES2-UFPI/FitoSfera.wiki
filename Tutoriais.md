@@ -5,7 +5,7 @@ Pré-requisitos:
 - **Node.js 20 ou superior** — confira com `node -v`.
 - **Editor de código** (utilizado: VS Code).
 - **Celular Android com o app Expo Go** instalado (Play Store), na **mesma rede Wi-Fi** do
-  computador que execurtará a build: é assim que o app carrega durante o desenvolvimento sem precisar gerar um APK a
+  computador que executará a build: é assim que o app carrega durante o desenvolvimento sem precisar gerar um APK a
   cada mudança.
 - **Git** configurado e acesso ao repositório do projeto.
 
@@ -197,7 +197,7 @@ async function registrarTarefa() {
 ```
 
 Assim como as notificações, essa tarefa só é agendada de verdade pelo Android num
-*development build* — no Expo Go, o treino é só ler o código e entender o registro da tarefa.
+*development build*.
 
 ---
 
