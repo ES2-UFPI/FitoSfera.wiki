@@ -176,7 +176,7 @@ async function agendarLembrete() {
 > do **Expo Go**. No treino, chame o `import()` de forma dinâmica (`await import('expo-notifications')`)
 > e só use notificações de fato num *development build* (`npx expo run:android`).
 
-Tarefa periódica em segundo plano (o FitoSfera vai reavaliar o jardim a cada 30 minutos):
+Tarefa periódica em segundo plano (o FitoSfera vai reavaliar o jardim a cada 180 minutos):
 
 ```ts
 import * as TaskManager from 'expo-task-manager';
