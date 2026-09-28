@@ -207,8 +207,8 @@ Assim como as notificações, essa tarefa só é agendada de verdade pelo Androi
 | --- | --- | --- |
 | Lucas Vilarinho | Básico | [Youtube](https://youtu.be/L1E4f_PPvKw) |
 | Felipe Gabriel | Persistência | [Youtube](https://youtu.be/ggH6HvC7dDc) |
-| Matheus Carneiro | Comunicação | [Youtube](https://youtu.be/77ktdBD7-HM) |
-| Gabriel Araújo | Notificações e Segundo Plano |  |
+| Matheus Carneiro | Comunicação |  |
+| Gabriel Araújo | Notificações e Segundo Plano | [Youtube](https://youtu.be/77ktdBD7-HM) |
 
 ---
 
