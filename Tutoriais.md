@@ -1,7 +1,7 @@
 ## 1. Preparação do ambiente de trabalho
 
 Pré-requisitos:
-
+https://github.com/ES2-UFPI/FitoSfera/wiki/_new
 - **Node.js 20 ou superior** — confira com `node -v`.
 - **Editor de código** (utilizado: VS Code).
 - **Celular Android com o app Expo Go** instalado (Play Store), na **mesma rede Wi-Fi** do
@@ -207,7 +207,7 @@ Assim como as notificações, essa tarefa só é agendada de verdade pelo Androi
 | --- | --- | --- |
 | Lucas Vilarinho | Básico | [Youtube](https://youtu.be/L1E4f_PPvKw) |
 | Felipe Gabriel | Persistência | [Youtube](https://youtu.be/ggH6HvC7dDc) |
-| Matheus Carneiro | Comunicação |  |
+| Matheus Carneiro | Comunicação | [Youtube](https://youtu.be/u0Vlfxf3L2I) |
 | Gabriel Araújo | Notificações e Segundo Plano | [Youtube](https://youtu.be/77ktdBD7-HM) |
 
 ---
