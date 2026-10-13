@@ -2,7 +2,7 @@
  
 | Data | Descrição | Autor |
 |---|---|---|
-| 13/10/2026 | Criação do planejamento da Sprint I | Lucas Vilarinho |
+| 13/10/2026 | Criação do planejamento da Sprint I | Lucas Vilarinho, Matheus Aguiar |
  
 # Sprint - 1a Iteração
 ## Informações da Sprint
