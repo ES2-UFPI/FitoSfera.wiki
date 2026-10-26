@@ -113,8 +113,8 @@ Convenções:
 
 | Membro | Desempenho | Avaliação |
 | ------ | ---------- | --------- |
-| Felipe Gabriel | Realizou todas as atividades com êxito | 1.0 |
-| Gabriel Araújo | Realizou todas as atividades com êxito | 1.0 |
-| Lucas Vilarinho | Realizou todas as atividades com êxito | 1.0 |
-| Matheus Aguiar | Realizou todas as atividades com êxito | 1.0 |
+| Felipe Gabriel | Busca de espécies com autocomplete (#21); painel com leituras em tempo quase real, comparação com a faixa recomendada e horário da última leitura (#33, #34, #36); sensor simulado (#46); vários jardins com sensor por jardim (#49); botão "Registrar rega" (#29) | 1.0 |
+| Gabriel Araújo | Destaque dos valores fora do ideal (#35); pareamento com o sensor via Bluetooth, status da conexão e tratamento de falhas (#47, #48, #50); tela de detalhamento da planta (#58, #59, #60, #61) | 1.0 |
+| Lucas Vilarinho | BASE do projeto: padrões, CI, Definition of Done, catálogo de espécies e armazenamento local (#42, #43, #44, #51, #52); jardim virtual (#17, #18, #19, #20); cadastro da planta com faixas recomendadas (#22, #23); portas do sensor e de regas (#45, #53)| 1.0 |
+| Matheus Aguiar | Liderança da sprint (Scrum Master); confirmação após o cadastro (#24); notificações de desvio com texto, abertura da planta e janela de horários (#25, #26, #27, #28); histórico, próxima rega e data da última rega (#30, #31, #32) | 1.0 |
 
