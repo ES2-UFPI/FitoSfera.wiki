@@ -6,6 +6,7 @@ Data | Descrição | Autor
 15/10/2026 | Alinhamento com o Project (histórias de usuário, tasks, prioridades e backlog da Sprint II) | Lucas Vilarinho
 17/10/2026 | Reestruturação da página conforme novas Issues | Lucas Vilarinho
 26/10/2026 | Fechamento da Sprint I | Matheus Aguiar
+27/10/2026 | Registro da Review e da Retrospectiva da Sprint I | Lucas Vilarinho |
 
 ## Como o planejamento é acompanhado
 
@@ -50,11 +51,11 @@ Convenções:
 
 | Item | Prioridade | Tasks | Pontos | Responsável(is) | Finalizada? |
 | ---- | ---------- | ----- | ------ | --------------- | ----------- |
-| [BASE](https://github.com/ES2-UFPI/FitoSfera/issues/62) | Urgent | [[#42]](https://github.com/ES2-UFPI/FitoSfera/issues/42) Definir o padrão de branches, commits e pull requests; [[#43]](https://github.com/ES2-UFPI/FitoSfera/issues/43) Configurar CI com verificação de tipos a cada pull request; [[#44])](https://github.com/ES2-UFPI/FitoSfera/issues/44) Definir a Definition of Done do time; [[#51]](https://github.com/ES2-UFPI/FitoSfera/issues/51) Criar o catálogo de espécies e definir o seu schema; [[#52]](https://github.com/ES2-UFPI/FitoSfera/issues/52) Definir o formato do armazenamento local e a versão de schema | 16 | Lucas Vilarinho | ✅ |
+| [BASE](https://github.com/ES2-UFPI/FitoSfera/issues/62) | Urgent | [[#42]](https://github.com/ES2-UFPI/FitoSfera/issues/42) Definir o padrão de branches, commits e pull requests; [[#43]](https://github.com/ES2-UFPI/FitoSfera/issues/43) Configurar CI com verificação de tipos a cada pull request; [[#44]](https://github.com/ES2-UFPI/FitoSfera/issues/44) Definir a Definition of Done do time; [[#51]](https://github.com/ES2-UFPI/FitoSfera/issues/51) Criar o catálogo de espécies e definir o seu schema; [[#52]](https://github.com/ES2-UFPI/FitoSfera/issues/52) Definir o formato do armazenamento local e a versão de schema | 16 | Lucas Vilarinho | ✅ |
 | [[US01 — Cadastro de planta pela busca por nome]](https://github.com/ES2-UFPI/FitoSfera/issues/1) | High | [[#21]](https://github.com/ES2-UFPI/FitoSfera/issues/21) Criar a busca de espécies por nome com autocomplete; [[#22]](https://github.com/ES2-UFPI/FitoSfera/issues/22) Adicionar a planta selecionada ao jardim virtual; [[#23]](https://github.com/ES2-UFPI/FitoSfera/issues/23) Associar os valores recomendados da espécie à planta cadastrada; [[#24]](https://github.com/ES2-UFPI/FitoSfera/issues/24) Exibir mensagem de confirmação após o cadastro | 14 | Lucas Vilarinho (#22, #23); Felipe Gabriel (#21); Matheus Aguiar (#24) | ✅ |
 | [[US03 — Painel com os dados do sensor]](https://github.com/ES2-UFPI/FitoSfera/issues/3) | High | [[#33]](https://github.com/ES2-UFPI/FitoSfera/issues/33) Criar o painel com umidade, temperatura e luz em tempo quase real; [[#34]](https://github.com/ES2-UFPI/FitoSfera/issues/34) Comparar o valor atual com o recomendado da espécie; [[#35]](https://github.com/ES2-UFPI/FitoSfera/issues/35) Destacar visualmente os valores fora do ideal; [[#36]](https://github.com/ES2-UFPI/FitoSfera/issues/36) Exibir o horário da última leitura | 10 | Felipe Gabriel (#33, #34, #36); Gabriel Araújo (#35) | ✅ |
-| [[US04 — Notificações para aguar ou reposicionar a planta]](https://github.com/ES2-UFPI/FitoSfera/issues/4) | High | [[#25])](https://github.com/ES2-UFPI/FitoSfera/issues/25) Enviar notificação push quando a leitura sair da faixa ideal; [[#26]](https://github.com/ES2-UFPI/FitoSfera/issues/26) Montar o texto da notificação com a planta e a ação necessária; [[#27]](https://github.com/ES2-UFPI/FitoSfera/issues/27) Abrir o detalhamento da planta ao tocar na notificação; [[#28]](https://github.com/ES2-UFPI/FitoSfera/issues/28) Respeitar o horário configurado ao enviar lembretes | 18 | Matheus Aguiar | ✅ |
-| [[US05 — Jardim virtual com todas as plantas]](https://github.com/ES2-UFPI/FitoSfera/issues/5) | High | [[#17](https://github.com/ES2-UFPI/FitoSfera/issues/17)] Criar a tela do jardim virtual em lista ou grade; [[#18]](https://github.com/ES2-UFPI/FitoSfera/issues/18) Exibir nome, foto e status resumido de cada planta na lista; [[#19]](https://github.com/ES2-UFPI/FitoSfera/issues/19) Criar o estado vazio com convite para cadastrar a primeira planta; [[#20]](https://github.com/ES2-UFPI/FitoSfera/issues/20) Abrir o detalhamento ao tocar em uma planta | 11 | Lucas Vilarinho | ✅ |
+| [[US04 — Notificações para aguar ou reposicionar a planta]](https://github.com/ES2-UFPI/FitoSfera/issues/4) | High | [[#25]](https://github.com/ES2-UFPI/FitoSfera/issues/25) Enviar notificação push quando a leitura sair da faixa ideal; [[#26]](https://github.com/ES2-UFPI/FitoSfera/issues/26) Montar o texto da notificação com a planta e a ação necessária; [[#27]](https://github.com/ES2-UFPI/FitoSfera/issues/27) Abrir o detalhamento da planta ao tocar na notificação; [[#28]](https://github.com/ES2-UFPI/FitoSfera/issues/28) Respeitar o horário configurado ao enviar lembretes | 18 | Matheus Aguiar | ✅ |
+| [[US05 — Jardim virtual com todas as plantas]](https://github.com/ES2-UFPI/FitoSfera/issues/5) | High | [[#17]](https://github.com/ES2-UFPI/FitoSfera/issues/17)] Criar a tela do jardim virtual em lista ou grade; [[#18]](https://github.com/ES2-UFPI/FitoSfera/issues/18) Exibir nome, foto e status resumido de cada planta na lista; [[#19]](https://github.com/ES2-UFPI/FitoSfera/issues/19) Criar o estado vazio com convite para cadastrar a primeira planta; [[#20]](https://github.com/ES2-UFPI/FitoSfera/issues/20) Abrir o detalhamento ao tocar em uma planta | 11 | Lucas Vilarinho | ✅ |
 | [[US08 — Registro da última rega]](https://github.com/ES2-UFPI/FitoSfera/issues/8) | High | [[#53]](https://github.com/ES2-UFPI/FitoSfera/issues/53) Definir a porta de regas e a política de retenção do histórico; [[#29]](https://github.com/ES2-UFPI/FitoSfera/issues/29) Criar o botão "Registrar rega" na tela da planta; [[#30]](https://github.com/ES2-UFPI/FitoSfera/issues/30) Criar a tela de histórico das últimas regas; [[#31]](https://github.com/ES2-UFPI/FitoSfera/issues/31) Usar a última rega no cálculo do próximo lembrete; [[#32](https://github.com/ES2-UFPI/FitoSfera/issues/32)] Exibir data e hora da última rega | 11 | Lucas Vilarinho (#53); Felipe Gabriel (#29); Matheus Aguiar (#30, #31, #32) | ✅ |
 | [[US02 — Conexão do app com o sensor]](https://github.com/ES2-UFPI/FitoSfera/issues/2) | Medium | [[#45]](https://github.com/ES2-UFPI/FitoSfera/issues/45) Definir a porta de leitura de sensor no domínio; [[#46]](https://github.com/ES2-UFPI/FitoSfera/issues/46) Criar o adaptador simulado de sensor para desenvolvimento sem hardware; [[#47]](https://github.com/ES2-UFPI/FitoSfera/issues/47) Criar o fluxo de pareamento do app com o sensor via BLE; [[#48]](https://github.com/ES2-UFPI/FitoSfera/issues/48) Exibir o status da conexão do sensor no app; [[#49](https://github.com/ES2-UFPI/FitoSfera/issues/49)] Associar um sensor pareado a um jardim; [[#50]](https://github.com/ES2-UFPI/FitoSfera/issues/50) Tratar falhas de pareamento e perda de conexão com mensagem clara | 21 | Lucas Vilarinho (#45); Felipe Gabriel (#46, #49); Gabriel Araújo (#47, #48, #50) | ✅ |
 | [[US06 — Detalhamento da planta]](https://github.com/ES2-UFPI/FitoSfera/issues/6) | Medium | [[#58]](https://github.com/ES2-UFPI/FitoSfera/issues/58) Exibir valores atuais do sensor ao lado dos recomendados; [[#59]](https://github.com/ES2-UFPI/FitoSfera/issues/59) Mostrar data de cadastro, última rega e histórico; [[#60]](https://github.com/ES2-UFPI/FitoSfera/issues/60) Concentrar as ações no detalhe (registrar rega, editar, excluir); [[#61]](https://github.com/ES2-UFPI/FitoSfera/issues/61) Organizar o detalhamento em uma única tela legível | 11 | Gabriel Araújo | ✅ |
@@ -93,27 +94,49 @@ Convenções:
 
 - Incremento testado em celular Android físico por meio de um APK independente, com o sensor real. Todas as 36 tasks foram concluídas, e a versão foi publicada como release v0.1.0.
 
+### Pontos principais da reunião
+
+- **Data:** 27/10/2026 · **Participantes:** time completo e o professor (cliente)
+- **Demonstração:** planejamento da sprint, organização, sprint backlog, telas da aplicação e release
+- **Feedback recebido:**
+  - priorizar boa ordem e seguimento de normas nos commits
+  - ajustar pontuação das issues e story points
+  - não realizar assignments inflexíveis de desenvolvedores para issues
+
 ## Retrospectiva da Sprint
 
 ### Problemas
 
+**Processos de trabalho**
 - Um pull request de feature foi integrado por engano na `main` em vez da `dev`, o que exigiu uma reversão e, depois, um merge especial para que a integração da `dev` na `main` não apagasse arquivos;
 - No início da sprint, alguns pull requests foram integrados sem revisão, antes de a proteção das branches estar ativa;
-- Os testes com o celular e com o sensor físico ficaram concentrados nos últimos dias da sprint, e só então apareceram problemas de integração (notificações em segundo plano e com o sensor Bluetooth, estante vazia ao reescolher o jardim);
-- A preparação do ambiente Android (versões do JDK, Android SDK e build nativo) consumiu tempo, já que o Bluetooth e as notificações não funcionam no Expo Go;
 - Houve sobreposição de escopo entre algumas tasks, como o sensor simulado, que já surgiu na porta do sensor antes da task dedicada a ele.
+
+**Dinâmicas, comportamentos e práticas**
+- Os testes com o celular e com o sensor físico ficaram concentrados nos últimos dias da sprint, e só então apareceram problemas de integração (notificações em segundo plano e com o sensor Bluetooth, estante vazia ao reescolher o jardim);
+
+**Ferramentas e ambiente**
+- A preparação do ambiente Android (versões do JDK, Android SDK e build nativo) consumiu tempo, já que o Bluetooth e as notificações não funcionam no Expo Go;
+
+### O que funcionou bem
+
+- A porta do sensor com o simulador permitiu fazer o painel e as notificações antes de a placa ficar pronta;
+- O CI em todo pull request e a proteção das branches pegaram erros antes do merge;
+- Os bugs do fim da sprint foram corrigidos com um teste que reproduz cada um.
 
 ### Ações de Melhoria
 
-- Seguir o `CONTRIBUTING.md` em todos os pull requests: títulos e commits no padrão Conventional Commits com o número da issue, branches no formato `nome#numero` e destino sempre na `dev`, com a `main` recebendo apenas a integração do fim da sprint;
-- Antecipar os testes em aparelho real e com o sensor: cada história só é considerada pronta depois de testada no celular, como já prevê a Definition of Done;
-- No planejamento, revisar a dependência e a sobreposição entre as tasks e dividir as tarefas grandes em partes menores.
+| Ação | Responsável | Como verificar na Sprint II |
+| ---- | ----------- | --------------------------- |
+| Testar cada história no celular antes de fechá-la | Todos | Nenhuma história fechada sem evidência de teste no aparelho |
+| Revisar dependências e sobreposição das tasks no planejamento | PO e Scrum Master | Planejamento da Sprint II sem tasks duplicadas |
+| Gerar o APK completo durante a sprint, não só no fim | PO | APK testado até 3 dias antes do fim da Sprint II |
 
 ## Avaliação de Desempenho
 
 | Membro | Desempenho | Avaliação |
 | ------ | ---------- | --------- |
-| Felipe Gabriel | Realizou todas as atividades com êxito | 1.0 |
-| Gabriel Araújo | Realizou todas as atividades com êxito | 1.0 |
-| Lucas Vilarinho | Realizou todas as atividades com êxito | 1.0 |
-| Matheus Aguiar | Realizou todas as atividades com êxito | 1.0 |
+| Felipe Gabriel | Busca de espécies com autocomplete (#21); painel com leituras em tempo quase real, comparação com a faixa recomendada e horário da última leitura (#33, #34, #36); sensor simulado (#46); vários jardins com sensor por jardim (#49); botão "Registrar rega" (#29) | 1.0 |
+| Gabriel Araújo | Destaque dos valores fora do ideal (#35); pareamento com o sensor via Bluetooth, status da conexão e tratamento de falhas (#47, #48, #50); tela de detalhamento da planta (#58, #59, #60, #61) | 1.0 |
+| Lucas Vilarinho | BASE do projeto: padrões, CI, Definition of Done, catálogo de espécies e armazenamento local (#42, #43, #44, #51, #52); jardim virtual (#17, #18, #19, #20); cadastro da planta com faixas recomendadas (#22, #23); portas do sensor e de regas (#45, #53) | 1.0 |
+| Matheus Aguiar | Liderança da sprint (Scrum Master); confirmação após o cadastro (#24); notificações de desvio com texto, abertura da planta e janela de horários (#25, #26, #27, #28); histórico, próxima rega e data da última rega (#30, #31, #32) | 1.0 |
