@@ -7,6 +7,7 @@ Data | Descrição | Autor
 17/10/2026 | Reestruturação da página conforme novas Issues | Lucas Vilarinho
 26/10/2026 | Fechamento da Sprint I | Matheus Aguiar
 27/10/2026 | Registro da Review e da Retrospectiva da Sprint I | Lucas Vilarinho |
+03/11/2026 | Criação do planejamento da Sprint II | Felipe Gabriel
 
 ## Como o planejamento é acompanhado
 
@@ -140,3 +141,45 @@ Convenções:
 | Gabriel Araújo | Destaque dos valores fora do ideal (#35); pareamento com o sensor via Bluetooth, status da conexão e tratamento de falhas (#47, #48, #50); tela de detalhamento da planta (#58, #59, #60, #61) | 1.0 |
 | Lucas Vilarinho | BASE do projeto: padrões, CI, Definition of Done, catálogo de espécies e armazenamento local (#42, #43, #44, #51, #52); jardim virtual (#17, #18, #19, #20); cadastro da planta com faixas recomendadas (#22, #23); portas do sensor e de regas (#45, #53) | 1.0 |
 | Matheus Aguiar | Liderança da sprint (Scrum Master); confirmação após o cadastro (#24); notificações de desvio com texto, abertura da planta e janela de horários (#25, #26, #27, #28); histórico, próxima rega e data da última rega (#30, #31, #32) | 1.0 |
+
+
+# Sprint - 2a Iteração
+
+## Informações da Sprint
+
+| Descrição                  | Valor              |
+| -------------------------- | ------------------ |
+| Data de início             | 05/11/2026         |
+| Data de término            | 17/11/2026         |
+| Duração (prevista)         | 12 dias            |
+| Líder da Sprint            | Felipe Gabriel     |
+| Itens na Sprint            | 11 histórias       |
+| Tasks na Sprint            | 40                 |
+| Total de pontos planejados | 92 pontos         |
+
+## Papéis
+
+| Papel                          | Nome            |
+| ------------------------------ | --------------- |
+| Product Owner                  | Lucas Vilarinho |
+| Scrum Master / Líder da Sprint | Felipe Gabriel  |
+| Desenvolvedor                  | Felipe Gabriel  |
+| Desenvolvedor                  | Gabriel Araújo  |
+| Desenvolvedor                  | Lucas Vilarinho |
+| Desenvolvedor                  | Matheus Aguiar  |
+
+## Planejamento da Sprint II
+
+| Item | Prioridade | Tasks | Pontos | Responsável(is) | Finalizada? |
+| ---- | ---------- | ----- | ------ | --------------- | ----------- |
+| [[US07 — Interface simples e intuitiva]](https://github.com/ES2-UFPI/FitoSfera/issues/7) | Medium | [[#37]](https://github.com/ES2-UFPI/FitoSfera/issues/37) Revisar a navegação principal para reduzir o número de toques; [[#38]](https://github.com/ES2-UFPI/FitoSfera/issues/38) Revisar os textos das telas para remover jargão técnico; [[#39]](https://github.com/ES2-UFPI/FitoSfera/issues/39) Destacar as ações principais em cada tela; [[#40]](https://github.com/ES2-UFPI/FitoSfera/issues/40) Aplicar o padrão de interface em todas as telas | 13 | A definir na sprint | ⬜ |
+| [[US10 — Atualização frequente dos dados do sensor]](https://github.com/ES2-UFPI/FitoSfera/issues/10) | Medium | [[#112]](https://github.com/ES2-UFPI/FitoSfera/issues/112) Criar a atualização periódica das leituras em intervalo configurável; [[#113]](https://github.com/ES2-UFPI/FitoSfera/issues/113) Adicionar atualização manual por pull-to-refresh no jardim virtual; [[#114]](https://github.com/ES2-UFPI/FitoSfera/issues/114) Criar o cache local da última leitura para uso offline | 6 | A definir na sprint | ⬜ |
+| [[US17 — Luz acumulada e avisos conforme o horário]](https://github.com/ES2-UFPI/FitoSfera/issues/87) | Medium | [[#88]](https://github.com/ES2-UFPI/FitoSfera/issues/88) Acrescentar ao catálogo a meta diária de luz e as faixas de dia e de noite; [[#89]](https://github.com/ES2-UFPI/FitoSfera/issues/89) Calcular o acumulado diário de luz, com reinício diário e tratamento de dias incompletos; [[#90]](https://github.com/ES2-UFPI/FitoSfera/issues/90) Salvar o acumulado no armazenamento local e migrar os dados antigos; [[#91]](https://github.com/ES2-UFPI/FitoSfera/issues/91) Criar o aviso de falta de luz e ajustar os avisos de temperatura e umidade ao horário; [[#92]](https://github.com/ES2-UFPI/FitoSfera/issues/92) Mostrar o progresso de luz do dia na tela de detalhes | 12 | A definir na sprint | ⬜ |
+| [[US18 — Sensor que guarda leituras sem conexão]](https://github.com/ES2-UFPI/FitoSfera/issues/93) | Medium | [[#94]](https://github.com/ES2-UFPI/FitoSfera/issues/94) Fazer o app receber leituras em lote e evitar duplicatas; [[#95]](https://github.com/ES2-UFPI/FitoSfera/issues/95) Enviar as leituras acumuladas, com data e hora, assim que a conexão voltar; [[#96]](https://github.com/ES2-UFPI/FitoSfera/issues/96) Limitar o uso de memória do buffer e definir o que descartar quando ele encher; [[#97]](https://github.com/ES2-UFPI/FitoSfera/issues/97) Guardar leituras no ESP32 sem conexão, só quando mudarem de forma significativa | 10 | A definir na sprint | ⬜ |
+| [[US09 — Horário personalizado dos lembretes]](https://github.com/ES2-UFPI/FitoSfera/issues/9) | Low | [[#54]](https://github.com/ES2-UFPI/FitoSfera/issues/54) Criar a porta e o adaptador de RepositorioDePreferencias; [[#115]](https://github.com/ES2-UFPI/FitoSfera/issues/115) Implementar a regra de silêncio por intervalo em dominio/ | 5 | A definir na sprint | ⬜ |
+| [[US11 — Exclusão de planta do jardim]](https://github.com/ES2-UFPI/FitoSfera/issues/11) | Low | [[#116]](https://github.com/ES2-UFPI/FitoSfera/issues/116) Criar o caso de uso ExcluirPlanta e a remoção no repositório de plantas; [[#117]](https://github.com/ES2-UFPI/FitoSfera/issues/117) Cancelar os lembretes e notificações agendados da planta excluída; [[#118]](https://github.com/ES2-UFPI/FitoSfera/issues/118) Adicionar a opção de excluir com diálogo de confirmação na tela da planta; [[#119]](https://github.com/ES2-UFPI/FitoSfera/issues/119) Atualizar o jardim virtual após a exclusão de uma planta | 7 | A definir na sprint | ⬜ |
+| [[US12 — Nível de dificuldade de cada espécie]](https://github.com/ES2-UFPI/FitoSfera/issues/12) | Low | [[#120]](https://github.com/ES2-UFPI/FitoSfera/issues/120) Adicionar o nível de dificuldade ao modelo e ao catálogo de espécies; [[#121]](https://github.com/ES2-UFPI/FitoSfera/issues/121) Exibir o selo de dificuldade nos resultados da busca; [[#122]](https://github.com/ES2-UFPI/FitoSfera/issues/122) Permitir ordenar e filtrar a busca por nível de dificuldade; [[#123]](https://github.com/ES2-UFPI/FitoSfera/issues/123) Implementar a regra de cálculo do nível de dificuldade em dominio/ | 8 | A definir na sprint | ⬜ |
+| [[US13 — Data de cadastro da planta]](https://github.com/ES2-UFPI/FitoSfera/issues/13) | Low | [[#124]](https://github.com/ES2-UFPI/FitoSfera/issues/124) Formatar as datas do app em pt-BR | 1 | A definir na sprint | ⬜ |
+| [[US14 — Expectativa de colheita]](https://github.com/ES2-UFPI/FitoSfera/issues/14) | Low | [[#125]](https://github.com/ES2-UFPI/FitoSfera/issues/125) Adicionar ao catálogo o tempo até a colheita, os estágios e a marca de espécie frutífera; [[#126]](https://github.com/ES2-UFPI/FitoSfera/issues/126) Exibir a expectativa de colheita e o estágio apenas para espécies frutíferas; [[#127]](https://github.com/ES2-UFPI/FitoSfera/issues/127) Determinar o estágio atual de desenvolvimento da planta; [[#128]](https://github.com/ES2-UFPI/FitoSfera/issues/128) Implementar a estimativa de colheita ajustada pelas condições do ambiente | 9 | A definir na sprint | ⬜ |
+| [[US15 — Rendimento de plantas frutíferas]](https://github.com/ES2-UFPI/FitoSfera/issues/15) | Low | [[#129]](https://github.com/ES2-UFPI/FitoSfera/issues/129) Criar o registro de colheita e o repositório de colheitas; [[#130]](https://github.com/ES2-UFPI/FitoSfera/issues/130) Criar o caso de uso e o formulário de registro de colheita; [[#131]](https://github.com/ES2-UFPI/FitoSfera/issues/131) Comparar o rendimento entre plantas; [[#132]](https://github.com/ES2-UFPI/FitoSfera/issues/132) Calcular o indicador de rendimento por período em dominio/; [[#133]](https://github.com/ES2-UFPI/FitoSfera/issues/133) Exibir o histórico de colheitas da planta | 10 | A definir na sprint | ⬜ |
+| [[US16 — Cadastro de planta por foto (IA)]](https://github.com/ES2-UFPI/FitoSfera/issues/16) | Low | [[#134]](https://github.com/ES2-UFPI/FitoSfera/issues/134) Permitir tirar foto ou escolher da galeria; [[#135]](https://github.com/ES2-UFPI/FitoSfera/issues/135) Criar a porta IdentificadorDeEspecie e o adaptador do serviço de reconhecimento; [[#136]](https://github.com/ES2-UFPI/FitoSfera/issues/136) Criar a tela de confirmação ou correção da espécie sugerida; [[#137]](https://github.com/ES2-UFPI/FitoSfera/issues/137) Cair para a busca por nome quando a identificação falhar | 11 | A definir na sprint | ⬜ |
