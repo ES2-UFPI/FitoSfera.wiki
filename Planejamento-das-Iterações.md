@@ -183,3 +183,88 @@ Convenções:
 | [[US14 — Expectativa de colheita]](https://github.com/ES2-UFPI/FitoSfera/issues/14) | Low | [[#125]](https://github.com/ES2-UFPI/FitoSfera/issues/125) Adicionar ao catálogo o tempo até a colheita, os estágios e a marca de espécie frutífera; [[#126]](https://github.com/ES2-UFPI/FitoSfera/issues/126) Exibir a expectativa de colheita e o estágio apenas para espécies frutíferas; [[#127]](https://github.com/ES2-UFPI/FitoSfera/issues/127) Determinar o estágio atual de desenvolvimento da planta; [[#128]](https://github.com/ES2-UFPI/FitoSfera/issues/128) Implementar a estimativa de colheita ajustada pelas condições do ambiente | 9 | Felipe Gabriel | ✅ |
 | [[US15 — Rendimento de plantas frutíferas]](https://github.com/ES2-UFPI/FitoSfera/issues/15) | Low | [[#129]](https://github.com/ES2-UFPI/FitoSfera/issues/129) Criar o registro de colheita e o repositório de colheitas; [[#130]](https://github.com/ES2-UFPI/FitoSfera/issues/130) Criar o caso de uso e o formulário de registro de colheita; [[#131]](https://github.com/ES2-UFPI/FitoSfera/issues/131) Comparar o rendimento entre plantas; [[#132]](https://github.com/ES2-UFPI/FitoSfera/issues/132) Calcular o indicador de rendimento por período em dominio/; [[#133]](https://github.com/ES2-UFPI/FitoSfera/issues/133) Exibir o histórico de colheitas da planta | 10 | Gabriel Araújo | ✅ |
 | [[US16 — Cadastro de planta por foto (IA)]](https://github.com/ES2-UFPI/FitoSfera/issues/16) | Low | [[#134]](https://github.com/ES2-UFPI/FitoSfera/issues/134) Permitir tirar foto ou escolher da galeria; [[#135]](https://github.com/ES2-UFPI/FitoSfera/issues/135) Criar a porta IdentificadorDeEspecie e o adaptador do serviço de reconhecimento; [[#136]](https://github.com/ES2-UFPI/FitoSfera/issues/136) Criar a tela de confirmação ou correção da espécie sugerida; [[#137]](https://github.com/ES2-UFPI/FitoSfera/issues/137) Cair para a busca por nome quando a identificação falhar | 11 | Não feita na sprint | ⬜ |
+## Sprint Review
+
+### Planejado
+
+- Interface mais simples: menos toques nos caminhos principais, textos sem jargão técnico, ações principais em destaque e um padrão visual único em todas as telas;
+- Atualização frequente dos dados do sensor, com intervalo configurável, atualização manual no jardim virtual e cache da última leitura para uso offline;
+- Luz acumulada no dia, com meta diária no catálogo, progresso na tela da planta, aviso de falta de luz e avisos de temperatura e umidade que respeitam o dia e a noite;
+- Sensor que continua somando a luz quando o celular está longe e entrega o total ao reconectar;
+- Horário personalizado dos lembretes;
+- Exclusão de planta do jardim, cancelando os avisos dela;
+- Nível de dificuldade de cada espécie, com selo, filtro e ordenação na busca;
+- Datas do app no formato brasileiro;
+- Expectativa de colheita e estágio de desenvolvimento das plantas frutíferas;
+- Registro de colheitas e comparação do rendimento entre plantas;
+- Cadastro de planta por foto, com identificação da espécie por IA.
+
+### Implementado
+
+- Interface revisada (US07): caminhos principais mais curtos a partir do jardim, textos centralizados num único módulo e sem jargão técnico, ação principal destacada em cada tela e padrão de interface aplicado em todas elas;
+
+- Atualização das leituras (US10): leitura periódica em intervalo configurável, puxar para atualizar no jardim virtual e cache da última leitura, que fica disponível sem conexão. O app e o firmware passaram para o novo contrato BLE, com o pacote de 19 bytes;
+
+- Luz acumulada e avisos conforme o horário (US17): o catálogo ganhou a meta diária de luz e faixas de temperatura e umidade para a noite; o app calcula a luz recebida no dia, zerando à meia-noite e marcando como incompletos os dias com dados faltando; as plantas já cadastradas foram migradas para a versão 4 do armazenamento; a tela da planta mostra "X% da luz de hoje"; e há aviso de falta de luz no fim do dia;
+
+- Luz acumulada sem conexão (US18): o ESP32 soma a luz num contador de tamanho fixo enquanto o celular está fora de alcance, e o app contabiliza esse total ao reconectar, sem contar a mesma luz duas vezes e marcando como incompleto o período de um reinício do sensor. Durante a sprint, o escopo da história foi reduzido à luz, e as tasks #95, #96 e #97 foram fechadas porque o contador do firmware já atendia aos critérios;
+
+- Horário dos lembretes (US09): tela para escolher a janela de horário, guardada no aparelho, e regra de silêncio fora dela;
+
+- Exclusão de planta (US11): excluir com confirmação na tela da planta, cancelamento dos avisos agendados, retomada de exclusões interrompidas e jardim atualizado depois da exclusão, inclusive quando a última planta sai;
+
+- Nível de dificuldade (US12): classificação de cada espécie a partir da rega, da luz e do manejo, selo nos resultados da busca e filtro e ordenação por dificuldade;
+
+- Datas em pt-BR (US13) em todo o app;
+
+- Expectativa de colheita (US14): prazos e estágios de colheita das frutíferas no catálogo, estágio atual da planta e estimativa de colheita com um ajuste conservador pelas condições do ambiente, mostradas só para espécies frutíferas;
+
+- Rendimento das frutíferas (US15): registro de colheitas, indicador de rendimento por período, comparação entre plantas e histórico de colheitas da planta;
+
+- O cadastro por foto (US16) não foi feito nesta sprint. Foram concluídas 36 das 40 tasks e 81 dos 92 pontos planejados.
+
+## Retrospectiva da Sprint
+
+### Problemas
+
+**Processos de trabalho**
+- A US16 (cadastro por foto) ficou de fora sem ter sido replanejada durante a sprint.
+
+**Dinâmicas, comportamentos e práticas**
+- Parte das tasks foi fechada sem teste no celular ou com a placa. A luz acumulada, por exemplo, foi verificada só pelos testes automatizados e pelo navegador;
+- Houve branch começada sem atualizar a partir da dev, o que obrigou a trazer as mudanças posteriormente.
+
+**Ferramentas e ambiente**
+- O sensor simulado não envia o contador de luz, então a luz acumulada só pode ser vista com a placa ou com dados gravados à mão no armazenamento;
+- A verificação de tipos local acusava um erro nos tipos de rota que o Expo Router gera, desatualizados, sem relação com as mudanças.
+
+### O que funcionou bem
+
+- Todos os 31 pull requests foram revisados por outra pessoa do time antes do merge, e nenhum foi parar na main por engano;
+- O CI pegou duas falhas em pull requests, que foram corrigidas antes do merge (33 das 36 execuções passaram);
+- Dividir as US's em tasks que se apoiavam umas nas outras permitiu entregar uma por vez, com testes;
+- O planejamento não teve tasks duplicadas.
+
+## Avaliação de Desempenho
+
+| Membro | Desempenho | Avaliação |
+| ------ | ---------- | --------- |
+| Felipe Gabriel | Liderança da sprint; atualização periódica, puxar para atualizar e cache offline (#112, #113, #114), com a adaptação do app e do firmware ao novo contrato BLE; exclusão de planta (#116, #117, #118, #119); datas em pt-BR (#124); expectativa de colheita e estágios (#125, #126, #127, #128) | 1.0 |
+| Gabriel Araújo | Interface simples e intuitiva: navegação, textos sem jargão, ações em destaque e padrão de interface (#37, #38, #39, #40); registro de colheitas, rendimento e histórico (#129, #130, #131, #132, #133) | 1.0 |
+| Lucas Vilarinho | Product Owner; luz acumulada no dia: catálogo, cálculo, armazenamento, progresso na tela e aviso de falta de luz (#88, #89, #90, #91, #92); luz acumulada pelo sensor sem conexão (#94) e redução do escopo da US18 (#95, #96, #97) | 1.0 |
+| Matheus Aguiar | Horário dos lembretes e regra de silêncio (#54, #115); nível de dificuldade: classificação, selo, filtro e ordenação (#120, #121, #122, #123) | 1.0 |
+
+## Evidências de Testes
+
+Todos os 31 pull requests da sprint acrescentaram ou alteraram testes automatizados na pasta `testes/`. O CI rodou esses testes em cada pull request antes do merge. O quadro traz ao menos um exemplo por membro.
+
+| Membro | Issue | Pull request | Testes escritos |
+| ------ | ----- | ------------ | --------------- |
+| Felipe Gabriel | [#114](https://github.com/ES2-UFPI/FitoSfera/issues/114) Cache local da última leitura para uso offline | [#139](https://github.com/ES2-UFPI/FitoSfera/pull/139) | `CacheDeLeiturasAsyncStorage.test.ts`, `SensorComCache.test.ts`, `FontesDosJardins.test.ts` (unidade); `painelDeCondicoes.test.tsx`, `indicadorDeConexao.test.tsx` (tela) |
+| Felipe Gabriel | [#128](https://github.com/ES2-UFPI/FitoSfera/issues/128) Estimativa de colheita ajustada pelas condições do ambiente | [#163](https://github.com/ES2-UFPI/FitoSfera/pull/163) | `EstimadorDeColheitaPorCondicoes.test.ts` (unidade) |
+| Gabriel Araújo | [#39](https://github.com/ES2-UFPI/FitoSfera/issues/39) Destacar as ações principais em cada tela | [#167](https://github.com/ES2-UFPI/FitoSfera/pull/167) | `acoesPrincipais.test.tsx` (tela) |
+| Gabriel Araújo | [#132](https://github.com/ES2-UFPI/FitoSfera/issues/132) Indicador de rendimento por período | [#155](https://github.com/ES2-UFPI/FitoSfera/pull/155) | `RendimentoDaColheita.test.ts` (unidade) |
+| Lucas Vilarinho | [#89](https://github.com/ES2-UFPI/FitoSfera/issues/89) Acumulado diário de luz, com reinício diário e dias incompletos | [#147](https://github.com/ES2-UFPI/FitoSfera/pull/147) | `LuzDoDia.test.ts` (unidade) |
+| Lucas Vilarinho | [#92](https://github.com/ES2-UFPI/FitoSfera/issues/92) Progresso de luz do dia na tela de detalhes | [#150](https://github.com/ES2-UFPI/FitoSfera/pull/150) | `luzDeHoje.test.tsx` (tela); `ObterLuzDoDia.test.ts`, `SensorComCache.test.ts` (unidade) |
+| Matheus Aguiar | [#54](https://github.com/ES2-UFPI/FitoSfera/issues/54) Porta e adaptador de RepositorioDePreferencias | [#138](https://github.com/ES2-UFPI/FitoSfera/pull/138) | `horarioDosLembretes.test.tsx` (tela); `AjustarPreferencias.test.ts`, `HorarioDoLembrete.test.ts` (unidade) |
+| Matheus Aguiar | [#122](https://github.com/ES2-UFPI/FitoSfera/issues/122) Ordenar e filtrar a busca por nível de dificuldade | [#165](https://github.com/ES2-UFPI/FitoSfera/pull/165) | `PesquisarEspecies.test.ts`, `ClassificadorDeDificuldade.test.ts` (unidade); `cadastroBusca.test.tsx` (tela) |
