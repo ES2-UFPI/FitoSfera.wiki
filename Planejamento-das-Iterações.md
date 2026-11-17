@@ -223,6 +223,13 @@ Convenções:
 
 - O cadastro por foto (US16) não foi feito nesta sprint. Foram concluídas 36 das 40 tasks e 81 dos 92 pontos planejados.
 
+### Pontos principais da reunião
+
+- **Data:** 17/11/2026 · **Participantes:** time completo e o professor (cliente)
+- **Demonstração:** planejamento da sprint, organização, sprint backlog, telas da aplicação e release
+- **Feedback recebido:**
+  - Adicionar evidências do uso de Padrões de Projeto no desenvolvimento do aplicativo.
+
 ## Retrospectiva da Sprint
 
 ### Problemas
