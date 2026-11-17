@@ -7,7 +7,9 @@ Data | Descrição | Autor
 17/10/2026 | Reestruturação da página conforme novas Issues | Lucas Vilarinho
 26/10/2026 | Fechamento da Sprint I | Matheus Aguiar
 27/10/2026 | Registro da Review e da Retrospectiva da Sprint I | Lucas Vilarinho |
-03/11/2026 | Criação do planejamento da Sprint II | Felipe Gabriel
+03/11/2026 | Criação do planejamento da Sprint II | Felipe Gabriel|
+13/11/2026 | Fechamento da Sprint II | Felipe Gabriel
+17/11/2026 | Adição do Feedback da Reunião da Sprint II | Lucas Vilarinho
 
 ## Como o planejamento é acompanhado
 
