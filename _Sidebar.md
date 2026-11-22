@@ -1,4 +1,4 @@
-<details open>
+<details>
 <summary><img src="https://cdn.jsdelivr.net/npm/@primer/octicons@19.8.0/build/svg/home-16.svg" width="16" height="16"> <a href="Home"><b>Home</b></a></summary>
 
 &emsp;&emsp;[O projeto](Home#o-projeto)<br>
